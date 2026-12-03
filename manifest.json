@@ -1,0 +1,16 @@
+{
+  "name": "IronLog Workout & Bodyweight Tracker",
+  "short_name": "IronLog",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101214",
+  "theme_color": "#101214",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
